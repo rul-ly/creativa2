@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/codeiva2/static/css/main.77cd906a.css",
+    "main.js": "/codeiva2/static/js/main.e0e25954.js",
+    "index.html": "/codeiva2/index.html",
+    "main.77cd906a.css.map": "/codeiva2/static/css/main.77cd906a.css.map",
+    "main.e0e25954.js.map": "/codeiva2/static/js/main.e0e25954.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.77cd906a.css",
+    "static/js/main.e0e25954.js"
+  ]
+}
