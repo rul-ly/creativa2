@@ -32,7 +32,7 @@ const Header = ({ darkMode, toggleDarkMode, scrollToSection }) => {
     <header className={`fixed top-0 w-full z-50 transition-all duration-300 ${
       isScrolled 
         ? 'bg-white/95 dark:bg-gray-900/95 backdrop-blur-md shadow-lg' 
-        : 'bg-transparent'
+        : 'bg-gradient-to-b from-black/30 to-transparent dark:from-black/50 dark:to-transparent'
     }`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16 lg:h-20">
