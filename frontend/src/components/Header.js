@@ -40,7 +40,7 @@ const Header = ({ darkMode, toggleDarkMode, scrollToSection }) => {
           <div className="flex-shrink-0">
             <button 
               onClick={() => handleNavClick('hero')}
-              className="text-2xl lg:text-3xl font-bold text-gray-900 dark:text-white hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200"
+              className="text-2xl lg:text-3xl font-bold text-gray-900 dark:text-white hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200 drop-shadow-lg"
             >
               Creativa
             </button>
