@@ -2,49 +2,75 @@
 export const mockPortfolioData = [
   {
     id: 1,
-    title: 'Wedding Photography - Sarah & John',
+    title: 'Hiburan Seru (2025) by HS',
     category: 'photography',
     type: 'image',
-    thumbnail: 'https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    thumbnail: process.env.PUBLIC_URL + '/img/25.07.19_HS/HS0.jpg',
     images: [
-      'https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
-      'https://images.unsplash.com/photo-1606216794074-735e91aa2c92?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
-      'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
-      'https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80'
+      process.env.PUBLIC_URL + '/img/25.07.19_HS/HS1.jpg',
+      process.env.PUBLIC_URL + '/img/25.07.19_HS/HS2.jpg',
+      process.env.PUBLIC_URL + '/img/25.07.19_HS/HS3.jpg',
+      process.env.PUBLIC_URL + '/img/25.07.19_HS/HS4.jpg',
+      process.env.PUBLIC_URL + '/img/25.07.19_HS/HS5.jpg',
+      process.env.PUBLIC_URL + '/img/25.07.19_HS/HS6.jpg',
+      process.env.PUBLIC_URL + '/img/25.07.19_HS/HS7.jpg',
+      process.env.PUBLIC_URL + '/img/25.07.19_HS/HS8.jpg',
+      process.env.PUBLIC_URL + '/img/25.07.19_HS/HS9.jpg',
+      process.env.PUBLIC_URL + '/img/25.07.19_HS/HS10.jpg',
+      process.env.PUBLIC_URL + '/img/25.07.19_HS/HS11.jpg',
+      process.env.PUBLIC_URL + '/img/25.07.19_HS/HS12.jpg',
+      process.env.PUBLIC_URL + '/img/25.07.19_HS/HS13.jpg'
     ],
-    description: 'Dokumentasi pernikahan yang romantis dan elegan dengan nuansa vintage. Mengabadikan momen-momen berharga sepanjang hari pernikahan dengan pendekatan storytelling yang natural.'
+    description: 'Hiburan Seru: Dokumentasi konser musik berbagai genre yang dibuat oleh HS. Mengabadikan momen panggung, interaksi penonton, dan energi musik secara dinamis dengan pendekatan storytelling yang hidup.'
   },
   {
     id: 2,
-    title: 'Corporate Video - Tech Startup',
+    title: 'JNE 2025',
     category: 'videography',
     type: 'video',
-    thumbnail: 'https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-    video: 'https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4',
-    description: 'Video profil perusahaan yang menampilkan budaya kerja dan inovasi teknologi terdepan. Diproduksi dengan kualitas sinematik untuk meningkatkan brand awareness.'
+    thumbnail: process.env.PUBLIC_URL + '/vid/25.02.27_JNE/jne_thum2.png',
+    video: 'https://www.youtube.com/embed/iSjoDBoN5co?autoplay=1&mute=1&loop=1&playlist=iSjoDBoN5co&modestbranding=1&controls=1&rel=0',
+    description:
+      'Video profil perusahaan yang menampilkan budaya kerja dan inovasi teknologi terdepan. Diproduksi dengan kualitas sinematik untuk meningkatkan brand awareness.',
   },
+
   {
     id: 3,
-    title: 'Fashion Editorial - Urban Style',
+    title: 'Graduation UNEJ',
     category: 'photography',
     type: 'image',
-    thumbnail: 'https://images.unsplash.com/photo-1529139574466-a303027c1d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    thumbnail: process.env.PUBLIC_URL + '/img/25.09.20_IC/IC0.jpg',
     images: [
-      'https://images.unsplash.com/photo-1529139574466-a303027c1d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
-      'https://images.unsplash.com/photo-1485968579580-b6d095142e6e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
-      'https://images.unsplash.com/photo-1581044777550-4cfa60707c03?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80'
+      process.env.PUBLIC_URL + '/img/25.09.20_IC/IC1.jpg',
+      process.env.PUBLIC_URL + '/img/25.09.20_IC/IC2.jpg',
+      process.env.PUBLIC_URL + '/img/25.09.20_IC/IC3.jpg',
+      process.env.PUBLIC_URL + '/img/25.09.20_IC/IC4.jpg',
+      process.env.PUBLIC_URL + '/img/25.09.20_IC/IC5.jpg',
+      process.env.PUBLIC_URL + '/img/25.09.20_IC/IC6.jpg',
+      process.env.PUBLIC_URL + '/img/25.09.20_IC/IC7.jpg',
+      process.env.PUBLIC_URL + '/img/25.09.20_IC/IC8.jpg',
+      process.env.PUBLIC_URL + '/img/25.09.20_IC/IC9.jpg',
+      process.env.PUBLIC_URL + '/img/25.09.20_IC/IC10.jpg',
+      process.env.PUBLIC_URL + '/img/25.09.20_IC/IC11.jpg',
+      process.env.PUBLIC_URL + '/img/25.09.20_IC/IC12.jpg',
+      process.env.PUBLIC_URL + '/img/25.09.20_IC/IC13.jpg',
+      process.env.PUBLIC_URL + '/img/25.09.20_IC/IC14.jpg',
+      process.env.PUBLIC_URL + '/img/25.09.20_IC/IC15.jpg'
     ],
-    description: 'Sesi foto fashion dengan konsep urban chic di lokasi perkotaan. Menampilkan tren fashion terkini dengan gaya fotografi yang bold dan kontemporer.'
+    description: 'Dokumentasi momen wisuda mahasiswa Universitas Jember (UNEJ) dengan pendekatan profesional, menangkap kebahagiaan, ekspresi, dan momen penting secara natural dan elegan.'
   },
   {
     id: 4,
-    title: 'Music Video - Indie Band',
-    category: 'editing',
+    title: 'Hiburan Seru (2025) by HS',
+    category: 'videography',
     type: 'video',
-    thumbnail: 'https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-    video: 'https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_2mb.mp4',
-    description: 'Editing video musik dengan efek visual yang kreatif dan color grading yang atmosferik. Menggabungkan footage performance dengan elemen naratif yang artistik.'
+    thumbnail: process.env.PUBLIC_URL + '/vid/25.08.02_HS/hs_thum.png',
+    video: 'https://www.youtube.com/embed/eopkNABcazg?autoplay=1&mute=1&loop=1&playlist=eopkNABcazg&modestbranding=1&controls=1&rel=0',
+    description:
+      'Hiburan Seru: Dokumentasi konser musik berbagai genre yang dibuat oleh HS. Mengabadikan momen panggung, interaksi penonton, dan energi musik secara dinamis dengan pendekatan storytelling yang hidup.',
   },
+
+  /* 
   {
     id: 5,
     title: 'Product Photography - Luxury Watch',
@@ -58,15 +84,18 @@ export const mockPortfolioData = [
     ],
     description: 'Fotografi produk dengan pencahayaan studio yang presisi untuk menampilkan detail dan kemewahan jam tangan premium. Setiap sudut dan refleksi diatur dengan sempurna.'
   },
+  */
   {
     id: 6,
-    title: 'Travel Documentary - Bali Culture',
+    title: 'Kinansyah Group - TVC',
     category: 'videography',
     type: 'video',
-    thumbnail: 'https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-    video: 'https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_5mb.mp4',
-    description: 'Dokumenter perjalanan yang mengeksplorasi kekayaan budaya Bali. Menampilkan tradisi, seni, dan kehidupan sehari-hari masyarakat lokal dengan pendekatan sinematik.'
+    thumbnail: process.env.PUBLIC_URL + '/vid/25.06.17_KN/kinansyah_thum.png',
+    video: 'https://www.youtube.com/embed/eopkNABcazg',
+    description: 'TVC perumahan Kinansyah Group yang menampilkan konsep hunian modern dan nyaman. Menekankan kualitas desain, fasilitas, dan gaya hidup yang ditawarkan, dikemas secara profesional dengan storytelling visual yang menarik.'
   },
+
+  /* 
   {
     id: 7,
     title: 'Commercial Edit - Food Brand',
@@ -76,6 +105,8 @@ export const mockPortfolioData = [
     video: 'https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4',
     description: 'Editing iklan komersial untuk brand makanan dengan pacing yang dinamis dan color grading yang menggugah selera. Focus pada visual yang appetizing dan branding yang kuat.'
   },
+  */
+  /*
   {
     id: 8,
     title: 'Portrait Session - Artist Series',
@@ -89,4 +120,5 @@ export const mockPortfolioData = [
     ],
     description: 'Seri potret artistik dengan pencahayaan dramatis dan komposisi yang kuat. Menampilkan karakter dan kepribadian subjek melalui ekspresi dan gesture yang natural.'
   }
+  */
 ];

@@ -22,10 +22,10 @@ const About = () => {
   }, []);
 
   const stats = [
-    { icon: Users, number: '100+', label: 'Klien Puas' },
-    { icon: Award, number: '50+', label: 'Penghargaan' },
-    { icon: Camera, number: '1000+', label: 'Proyek Selesai' },
-    { icon: Heart, number: '5', label: 'Tahun Pengalaman' }
+    { icon: Camera, number: '50+', label: 'Proyek Selesai' },
+    { icon: Heart, number: '50+', label: 'Klien Puas' },
+    { icon: Users, number: '5+', label: 'Tim Profesional' },
+    { icon: Award, number: '2+', label: 'Tahun Pengalaman' },
   ];
 
   return (

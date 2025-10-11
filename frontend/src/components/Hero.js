@@ -27,7 +27,7 @@ const Hero = ({ scrollToSection }) => {
       ref={heroRef}
       className="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-gray-900 via-gray-800 to-black overflow-hidden opacity-0 transition-all duration-1000"
       style={{
-        backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2071&q=80')`,
+        backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.4)), url(${process.env.PUBLIC_URL}/img/hero-prob.png)`,
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         backgroundAttachment: 'fixed'
@@ -39,9 +39,9 @@ const Hero = ({ scrollToSection }) => {
       {/* Content */}
       <div className="relative z-10 text-center px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
         <h1 className="text-4xl sm:text-6xl lg:text-7xl xl:text-8xl font-bold text-white mb-6 leading-tight">
-          <span className="block">Visual yang</span>
+          <span className="block"></span>
           <span className="block bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">
-            Berbicara.
+             
           </span>
           <span className="block text-3xl sm:text-4xl lg:text-5xl xl:text-6xl mt-2">
             Cerita yang Bertahan.

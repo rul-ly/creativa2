@@ -29,18 +29,24 @@ const Header = ({ darkMode, toggleDarkMode, scrollToSection }) => {
   };
 
   return (
-    <header className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-      isScrolled 
-        ? 'bg-white/95 dark:bg-gray-900/95 backdrop-blur-md shadow-lg' 
-        : 'bg-gradient-to-b from-black/30 to-transparent dark:from-black/50 dark:to-transparent'
-    }`}>
+    <header
+      className={`fixed top-0 w-full z-50 transition-all duration-300 ${
+        isScrolled
+          ? 'bg-white/95 dark:bg-gray-900/95 backdrop-blur-md shadow-lg'
+          : 'bg-gradient-to-b from-black/30 to-transparent dark:from-black/50 dark:to-transparent'
+      }`}
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16 lg:h-20">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <button 
+            <button
               onClick={() => handleNavClick('hero')}
-              className="text-2xl lg:text-3xl font-bold text-gray-900 dark:text-white hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200 drop-shadow-lg"
+              className={`text-2xl lg:text-3xl font-bold transition-colors duration-200 drop-shadow-lg ${
+                isScrolled
+                  ? 'text-gray-900 dark:text-white hover:text-gray-700 dark:hover:text-gray-300'
+                  : 'text-white hover:text-gray-300'
+              }`}
             >
               Creativa
             </button>
@@ -52,10 +58,18 @@ const Header = ({ darkMode, toggleDarkMode, scrollToSection }) => {
               <button
                 key={item.id}
                 onClick={() => handleNavClick(item.id)}
-                className="text-gray-900 dark:text-white hover:text-gray-600 dark:hover:text-gray-300 font-medium transition-colors duration-200 relative group drop-shadow-lg"
+                className={`font-medium transition-colors duration-200 relative group drop-shadow-lg ${
+                  isScrolled
+                    ? 'text-gray-900 dark:text-white hover:text-gray-600 dark:hover:text-gray-300'
+                    : 'text-white hover:text-gray-300'
+                }`}
               >
                 {item.name}
-                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gray-900 dark:bg-white transition-all duration-200 group-hover:w-full"></span>
+                <span
+                  className={`absolute -bottom-1 left-0 w-0 h-0.5 transition-all duration-200 group-hover:w-full ${
+                    isScrolled ? 'bg-gray-900 dark:bg-white' : 'bg-white'
+                  }`}
+                ></span>
               </button>
             ))}
           </nav>
@@ -73,7 +87,11 @@ const Header = ({ darkMode, toggleDarkMode, scrollToSection }) => {
             {/* Mobile menu button */}
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="lg:hidden p-2 rounded-md text-gray-900 dark:text-white hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors duration-200"
+              className={`lg:hidden p-2 rounded-md transition-colors duration-200 ${
+                isScrolled
+                  ? 'text-gray-900 dark:text-white hover:bg-gray-100 dark:hover:bg-gray-800'
+                  : 'text-white hover:bg-gray-800/50'
+              }`}
               aria-label="Toggle mobile menu"
             >
               {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
@@ -82,15 +100,21 @@ const Header = ({ darkMode, toggleDarkMode, scrollToSection }) => {
         </div>
 
         {/* Mobile Navigation */}
-        <div className={`lg:hidden transition-all duration-300 overflow-hidden ${
-          isMobileMenuOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
-        }`}>
+        <div
+          className={`lg:hidden transition-all duration-300 overflow-hidden ${
+            isMobileMenuOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
+          }`}
+        >
           <nav className="py-4 space-y-2">
             {navItems.map((item) => (
               <button
                 key={item.id}
                 onClick={() => handleNavClick(item.id)}
-                className="block w-full text-left px-4 py-2 text-gray-900 dark:text-white hover:bg-gray-100 dark:hover:bg-gray-800 rounded-md transition-colors duration-200"
+                className={`block w-full text-left px-4 py-2 rounded-md transition-colors duration-200 ${
+                  isScrolled
+                    ? 'text-gray-900 dark:text-white hover:bg-gray-100 dark:hover:bg-gray-800'
+                    : 'text-white hover:bg-gray-800/50'
+                }`}
               >
                 {item.name}
               </button>
